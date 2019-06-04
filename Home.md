@@ -1,1 +1,21 @@
 Welcome to the 3d_printer wiki!
+
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_3_way_corner_plate.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_dual_rail_lift.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_dual_rail_mount.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_inside_3_way.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_inside_l.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_rail_carriage_lift.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_rail_lift.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_rail_mount.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_z_carriage_center.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_z_carriage_left.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_z_carriage.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-2020_z_carriage_right.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-608zz_mount.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-height_lever.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-pivot_mount.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-pivot_nut_holder.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-platform_corner.png)
+(https://github.com/Ac0lyte/3d_printer/wiki/png/printer_frame-scs10uu_mount.png)
+
